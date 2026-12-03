@@ -3,7 +3,7 @@
 ## Block diagram
 
 ```text
-                 ctrl[2:0]
+                  sel[2:0]
                      |
                      v
               +-------------+
