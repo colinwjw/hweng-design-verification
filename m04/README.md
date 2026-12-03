@@ -1,13 +1,4 @@
-## ALU Opcodes
-
-| Opcode | Op  | Result            |
-|--------|-----|-------------------|
-| 000    | ADD | a + b             |
-| 001    | SUB | a - b             |
-| 010    | AND | a & b             |
-| 011    | OR  | a \| b            |
-| 100    | XOR | a ^ b             |
-| 101    | SLT | (a < b) ? 1 : 0   |
+# ALU
 
 ## Block diagram
 
@@ -34,17 +25,16 @@ flowchart LR
 | `carry` | out | 1 | Carry out of bit 7 (ADD/SUB only, else 0) |
 | `overflow` | out | 1 | Signed overflow (ADD/SUB only, else 0) |
 
-## Operations
+## Operation Codes
 
-| `ctrl` | Op | `result` |
-|---|---|---|
-| `000` | ADD | $a + b$ |
-| `001` | SUB | $a - b$ |
-| `010` | AND | $a \land b$ |
-| `011` | OR | $a \lor b$ |
-| `100` | XOR | $a \oplus b$ |
-| `101` | SLT | $1$ if $a <_{signed} b$, else $0$ |
-| `110`, `111` | — | $0$ (default) |
+| Opcode | Op  | Result            |
+|--------|-----|-------------------|
+| 000    | ADD | a + b             |
+| 001    | SUB | a - b             |
+| 010    | AND | a & b             |
+| 011    | OR  | a \| b            |
+| 100    | XOR | a ^ b             |
+| 101    | SLT | (a < b) ? 1 : 0   |
 
 ## Flags
 
