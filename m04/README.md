@@ -2,15 +2,16 @@
 
 ## Block diagram
 
-                 ctrl[2:0]
-                     |
-                     v
-              +-------------+
-  a[7:0] ---->|             |----> result[7:0]
-              |  8-bit ALU  |----> zero
-  b[7:0] ---->|             |----> carry
-              |             |----> overflow
-              +-------------+
+```mermaid
+flowchart LR
+    A["a[7:0]"] --> ALU
+    B["b[7:0]"] --> ALU
+    CTRL["ctrl[2:0]"] --> ALU
+    ALU["8-bit ALU<br/>(combinational)"] --> R["result[7:0]"]
+    ALU --> Z["zero"]
+    ALU --> C["carry"]
+    ALU --> V["overflow"]
+```
 
 ## Interface
 
