@@ -20,7 +20,7 @@
 |---|---|---|---|
 | `a` | in | 8 | Operand A |
 | `b` | in | 8 | Operand B |
-| `ctrl` | in | 3 | Operation select |
+| `sel` | in | 3 | Operation select |
 | `result` | out | 8 | Operation result |
 | `zero` | out | 1 | High when `result == 0` |
 | `carry` | out | 1 | Carry out of bit 7 (ADD/SUB only, else 0) |
