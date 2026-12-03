@@ -11,6 +11,9 @@ flowchart LR
     ALU --> Z["zero"]
     ALU --> C["carry"]
     ALU --> V["overflow"]
+
+    classDef port fill:none,stroke:none
+    class A,B,CTRL,R,Z,C,V port
 ```
 
 ## Interface
